@@ -13,7 +13,7 @@ from .engine import (
 from .license_guard import LicenseStatus, check_license_status
 from .models import Chronotype, ChronotypeMatch, TaskCategory, UltradianBlock, UltradianSchedule
 
-__version__ = "0.1.1"
+__version__ = "0.1.2"
 
 __all__ = [
     "Chronotype",

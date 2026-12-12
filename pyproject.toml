@@ -1,10 +1,10 @@
 [build-system]
-requires = ["setuptools>=68.0"]
+requires = ["setuptools>=75.0.0"]
 build-backend = "setuptools.build_meta"
 
 [project]
 name = "ultradian"
-version = "0.1.1"
+version = "0.1.2"
 description = "Prevent cognitive burnout and late-night defect spikes with chronotype task matching, 90/20 ATP ultradian block packing, Hormesis stress-recovery calibration, and circadian commit risk scoring."
 readme = "README.md"
 license = "MIT"
@@ -57,3 +57,6 @@ Issues = "https://github.com/skupriienko/ultradian/issues"
 [tool.mutmut]
 paths_to_mutate = ["src/ultradian"]
 tests_dir = ["tests"]
+
+[tool.setuptools.package-data]
+ultradian = ["py.typed"]
