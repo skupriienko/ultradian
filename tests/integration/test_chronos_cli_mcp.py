@@ -17,9 +17,7 @@ def test_integration_cli_end_to_end(tmp_path: Path) -> None:
         encoding="utf-8",
     )
     assert (
-        cli_main(
-            ["match-chronotype", "--chronotype", "lark", "--hour", "9", "--task", "deep_work"]
-        )
+        cli_main(["match-chronotype", "--chronotype", "lark", "--hour", "9", "--task", "deep_work"])
         == 0
     )
     assert cli_main(["pack-ultradian", str(tasks_file), "--atp-budget", "100"]) == 0

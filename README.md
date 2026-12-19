@@ -22,6 +22,7 @@ cargo build --manifest-path rust/Cargo.toml --release
 
 ```python
 """Quickstart example for ultradian."""
+
 from ultradian import (
     aequilibrium_burnout_risk,
     biorhythmic_commit_risk,
@@ -35,10 +36,13 @@ def main() -> None:
     slot = match_chronotype_slot("lark", hour=9, task_type="deep_work")
     assert slot.energy_score > 0.0
 
-    sched = pack_ultradian_schedule([
-        {"id": "t1", "atp_cost": 40, "priority": 10},
-        {"id": "t2", "atp_cost": 45, "priority": 8},
-    ], atp_budget=100)
+    sched = pack_ultradian_schedule(
+        [
+            {"id": "t1", "atp_cost": 40, "priority": 10},
+            {"id": "t2", "atp_cost": 45, "priority": 8},
+        ],
+        atp_budget=100,
+    )
     assert "t1" in sched.packed_task_ids
 
     zone = calibrate_hormesis(stress=55.0, recovery=50.0)
